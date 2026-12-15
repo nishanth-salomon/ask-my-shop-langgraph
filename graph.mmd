@@ -1,0 +1,32 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	route(route)
+	retrieve(retrieve)
+	answer(answer)
+	verify(verify)
+	finish_out_of_scope(finish_out_of_scope)
+	finish_no_retrieval(finish_no_retrieval)
+	finish_abstained(finish_abstained)
+	finish_answered(finish_answered)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> route;
+	answer --> verify;
+	retrieve -.-> answer;
+	retrieve -.-> finish_no_retrieval;
+	route -.-> finish_out_of_scope;
+	route -.-> retrieve;
+	verify -.-> finish_abstained;
+	verify -.-> finish_answered;
+	finish_abstained --> __end__;
+	finish_answered --> __end__;
+	finish_no_retrieval --> __end__;
+	finish_out_of_scope --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+
