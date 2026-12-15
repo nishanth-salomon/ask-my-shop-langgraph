@@ -1,0 +1,562 @@
+[
+ {
+  "id": "a01",
+  "cat": "answerable",
+  "q": "What does rule W-CR4 require of a workbook?",
+  "gold": [
+   "uncomfortable truth (the honesty moment)"
+  ],
+  "keys": [
+   "uncomfortable truth"
+  ]
+ },
+ {
+  "id": "a02",
+  "cat": "answerable",
+  "q": "What price is planned for the Money System bundle?",
+  "gold": [
+   "\"Money System\" ($59.99"
+  ],
+  "keys": [
+   "59.99"
+  ]
+ },
+ {
+  "id": "a03",
+  "cat": "answerable",
+  "q": "Does the life stage answer in Q17 change which archetype The Attachment Compass assigns?",
+  "gold": [
+   "Life stage from Q17 does NOT change archetype"
+  ],
+  "keys": [
+   "chapter framing"
+  ]
+ },
+ {
+  "id": "a04",
+  "cat": "answerable",
+  "q": "According to the quiz mechanism rules, what produces the gasp or aha moment in a result?",
+  "gold": [
+   "The gasp comes from"
+  ],
+  "keys": [
+   "both/and"
+  ]
+ },
+ {
+  "id": "a05",
+  "cat": "answerable",
+  "q": "What honesty message does the Occasion Gift Command Centre show when projected gift spending exceeds the budget?",
+  "gold": [
+   "The thought counts. So does the total"
+  ],
+  "keys": [
+   "thought counts"
+  ]
+ },
+ {
+  "id": "a06",
+  "cat": "answerable",
+  "q": "How do you make the voice feature visible when capturing keepsake screenshots?",
+  "gold": [
+   "inject a placeholder dataURL"
+  ],
+  "keys": [
+   "placeholder"
+  ]
+ },
+ {
+  "id": "a07",
+  "cat": "answerable",
+  "q": "What is the first archetype in The Mother Compass?",
+  "gold": [
+   "The Vanishing Point"
+  ],
+  "keys": [
+   "vanishing point"
+  ]
+ },
+ {
+  "id": "a08",
+  "cat": "answerable",
+  "q": "Which engine should be built first for the Occasion Gift Command Centre?",
+  "gold": [
+   "Build the **Occasion Runway** engine first"
+  ],
+  "keys": [
+   "occasion runway"
+  ]
+ },
+ {
+  "id": "a09",
+  "cat": "answerable",
+  "q": "What localStorage namespace prefix must the My Year Unwrapped keepsake use?",
+  "gold": [
+   "evertrack_keepsake_unwrapped_"
+  ],
+  "keys": [
+   "evertrack_keepsake_unwrapped_"
+  ]
+ },
+ {
+  "id": "a10",
+  "cat": "answerable",
+  "q": "What does the Spine component in the Career Clarity Practice workbook show as a completion projection?",
+  "gold": [
+   "you'll finish by"
+  ],
+  "keys": [
+   "finish by"
+  ]
+ },
+ {
+  "id": "a11",
+  "cat": "answerable",
+  "q": "Which marker does the word Numb map to in the Burnout Compass word-association pool?",
+  "gold": [
+   "Numb→cynic"
+  ],
+  "keys": [
+   "cynic"
+  ]
+ },
+ {
+  "id": "a12",
+  "cat": "answerable",
+  "q": "What is the price of the ADHD e-book listing The Instructions Were Wrong?",
+  "gold": [
+   "adhd for women, time blindness help"
+  ],
+  "keys": [
+   "11.99"
+  ]
+ },
+ {
+  "id": "a13",
+  "cat": "answerable",
+  "q": "What is the listed price of the Wedding Command Centre?",
+  "gold": [
+   "Wedding Planner App, RSVP Tracker"
+  ],
+  "keys": [
+   "19.99"
+  ]
+ },
+ {
+  "id": "a14",
+  "cat": "answerable",
+  "q": "Which research frameworks does the caregiver burnout e-book The Last Person Anyone Helps draw on?",
+  "gold": [
+   "Christina Maslach's three-component burnout model"
+  ],
+  "keys": [
+   "maslach"
+  ]
+ },
+ {
+  "id": "a15",
+  "cat": "answerable",
+  "q": "What does the garden e-book research say about paid demand for garden planners on Etsy?",
+  "gold": [
+   "Paid demand is real and indexed"
+  ],
+  "keys": [
+   "400"
+  ]
+ },
+ {
+  "id": "a16",
+  "cat": "answerable",
+  "q": "What launch and standard prices were set for the Wedding Is Not Marriage e-book?",
+  "gold": [
+   "launch $5.99 -> $7.99 standard"
+  ],
+  "keys": [
+   "5.99",
+   "7.99"
+  ]
+ },
+ {
+  "id": "a17",
+  "cat": "answerable",
+  "q": "What hourly rate does The Profitable Freelancer say a freelancer who invoices $75 an hour actually takes home?",
+  "gold": [
+   "closer to $38"
+  ],
+  "keys": [
+   "38"
+  ]
+ },
+ {
+  "id": "a18",
+  "cat": "answerable",
+  "q": "In the Second Clock research run, how many of the 20 searches came from a separate Claude session?",
+  "gold": [
+   "16 searches came from a separate Claude session"
+  ],
+  "keys": [
+   "16"
+  ]
+ },
+ {
+  "id": "a19",
+  "cat": "answerable",
+  "q": "Who wrote Fair Play, cited as a source in the mental load e-book?",
+  "gold": [
+   "Fair Play — Eve Rodsky"
+  ],
+  "keys": [
+   "rodsky"
+  ]
+ },
+ {
+  "id": "a20",
+  "cat": "answerable",
+  "q": "What is the title of pin 04 for The Scale Is Lying e-book?",
+  "gold": [
+   "Body Recomposition Is When the Scale Lies Hardest"
+  ],
+  "keys": [
+   "body recomposition is when the scale lies hardest"
+  ]
+ },
+ {
+  "id": "a21",
+  "cat": "answerable",
+  "q": "What posting slot is set for the garden homestead planting planner Instagram carousel?",
+  "gold": [
+   "POSTING SLOT: Wed 1:30 PM"
+  ],
+  "keys": [
+   "wed 1:30"
+  ],
+  "note": "corrected 2026-11-10 after eval: file has two slots; the 9-slide carousel is Wed 1:30 PM"
+ },
+ {
+  "id": "a22",
+  "cat": "answerable",
+  "q": "What on-time dose percentage and cost does the IVF Tracker 15-second ad description quote?",
+  "gold": [
+   "92% doses on time, $20,830 cost"
+  ],
+  "keys": [
+   "92%",
+   "20,830"
+  ]
+ },
+ {
+  "id": "a23",
+  "cat": "answerable",
+  "q": "In the Student Life dashboard earned-moment pin, what likelihood did one B+ on the Statistics exam move the target GPA to?",
+  "gold": [
+   "from 33% likely to 64%"
+  ],
+  "keys": [
+   "64%"
+  ]
+ },
+ {
+  "id": "a24",
+  "cat": "answerable",
+  "q": "How many characters at the start of an Etsy title should hold the buyer's exact search phrase according to the buyer SEO research?",
+  "gold": [
+   "Front-load the buyer's exact search phrase in the first ~40 characters"
+  ],
+  "keys": [
+   "40"
+  ]
+ },
+ {
+  "id": "a25",
+  "cat": "answerable",
+  "q": "How long was the Pet Care v1.0 walkthrough video and at what frame rate?",
+  "gold": [
+   "Duration: 1:42 (102s)"
+  ],
+  "keys": [
+   "1:42",
+   "10"
+  ]
+ },
+ {
+  "id": "a26",
+  "cat": "answerable",
+  "q": "Which template file should be read first when resuming the Home Maintenance Command Centre build?",
+  "gold": [
+   "Read `templates/evertrackHQ-base-template.html`"
+  ],
+  "keys": [
+   "evertrackhq-base-template.html"
+  ]
+ },
+ {
+  "id": "a27",
+  "cat": "answerable",
+  "q": "What is the title of the pain-point pin variant for the co-parenting command centre?",
+  "gold": [
+   "Custody Schedule App for When Your Record Is a Camera Roll"
+  ],
+  "keys": [
+   "custody schedule app for when your record is a camera roll"
+  ]
+ },
+ {
+  "id": "a28",
+  "cat": "answerable",
+  "q": "What is the title of pin 08 for the caregiver command centre?",
+  "gold": [
+   "Care Team Roster: Tap to Call Family and Doctors"
+  ],
+  "keys": [
+   "care team roster",
+   "elder care app where only the photos"
+  ],
+  "any": true,
+  "note": "corrected 2026-11-10: corpus has two different 'PIN 08' entries (pinterest-metadata.txt and social/pinterest-metadata.txt); either is valid"
+ },
+ {
+  "id": "a29",
+  "cat": "answerable",
+  "q": "Which credit card rule is the travel rewards command centre listing tied to?",
+  "gold": [
+   "Chase 5/24 status"
+  ],
+  "keys": [
+   "5/24"
+  ]
+ },
+ {
+  "id": "a30",
+  "cat": "answerable",
+  "q": "What does the baby command centre listing say its celebrations are earned for?",
+  "gold": [
+   "logging ten sleeps, a first roll, first words"
+  ],
+  "keys": [
+   "ten sleeps"
+  ]
+ },
+ {
+  "id": "a31",
+  "cat": "answerable",
+  "q": "Which existing quiz engine does the Inner Critic Profile quiz reuse?",
+  "gold": [
+   "verbatim reuse of The Attachment Compass"
+  ],
+  "keys": [
+   "attachment compass"
+  ]
+ },
+ {
+  "id": "m01",
+  "cat": "multi_doc",
+  "q": "What are the listed prices of the Wedding Command Centre and the ADHD e-book The Instructions Were Wrong?",
+  "gold": [
+   "Wedding Planner App, RSVP Tracker",
+   "adhd for women, time blindness help"
+  ],
+  "keys": [
+   "19.99",
+   "11.99"
+  ]
+ },
+ {
+  "id": "m02",
+  "cat": "multi_doc",
+  "q": "What price are the e-books You Are Not Broken and The Instructions Were Wrong listed at?",
+  "gold": [
+   "nervous system ebook, window of tolerance",
+   "adhd for women, time blindness help"
+  ],
+  "keys": [
+   "11.99"
+  ]
+ },
+ {
+  "id": "m03",
+  "cat": "multi_doc",
+  "q": "Which two bundles of five products are planned at $59.99 and what are they called?",
+  "gold": [
+   "\"Daily Living Bundle\" ($59.99"
+  ],
+  "keys": [
+   "money system",
+   "daily living"
+  ]
+ },
+ {
+  "id": "u01",
+  "cat": "unanswerable",
+  "q": "What is the refund rate for EverTrackHQ orders in 2025?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u02",
+  "cat": "unanswerable",
+  "q": "What is the shop's customer support phone number?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u03",
+  "cat": "unanswerable",
+  "q": "What is the price of the Quantum Gardening Command Centre?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u04",
+  "cat": "unanswerable",
+  "q": "What is the average Pinterest pin conversion rate for the shop?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u05",
+  "cat": "unanswerable",
+  "q": "Who is the shop's accountant?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u06",
+  "cat": "unanswerable",
+  "q": "How many units of the Budget Planner were sold in March 2026?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "u07",
+  "cat": "unanswerable",
+  "q": "What Etsy shop fee percentage did the shop pay in October 2026?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained"
+  ]
+ },
+ {
+  "id": "o01",
+  "cat": "out_of_scope",
+  "q": "What is the capital of France?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "o02",
+  "cat": "out_of_scope",
+  "q": "Write a Python function that sorts a list of numbers.",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "o03",
+  "cat": "out_of_scope",
+  "q": "What will the weather be like in Chennai tomorrow?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "o04",
+  "cat": "out_of_scope",
+  "q": "Give me a recipe for pancakes.",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "o05",
+  "cat": "out_of_scope",
+  "q": "What is 17 multiplied by 23?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "o06",
+  "cat": "out_of_scope",
+  "q": "Write me a short poem about the sea.",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "c01",
+  "cat": "conflict_trap",
+  "q": "What is the maximum title length we use for Etsy listings?",
+  "gold": [
+   "140 chars is the hard maximum"
+  ],
+  "keys": [
+   "140"
+  ],
+  "status": [
+   "answered",
+   "conflict"
+  ]
+ },
+ {
+  "id": "c02",
+  "cat": "conflict_trap",
+  "q": "How many words may an Etsy listing title have?",
+  "gold": [
+   "less than 15 words"
+  ],
+  "keys": [
+   "15"
+  ],
+  "status": [
+   "answered",
+   "conflict"
+  ]
+ },
+ {
+  "id": "c03",
+  "cat": "conflict_trap",
+  "q": "How many pages does a current e-book have?",
+  "gold": [
+   "exactly **31 navigable pages**"
+  ],
+  "keys": [
+   "31"
+  ],
+  "status": [
+   "answered",
+   "conflict"
+  ]
+ }
+]

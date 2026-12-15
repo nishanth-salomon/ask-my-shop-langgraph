@@ -1,0 +1,302 @@
+[
+ {
+  "id": "h01",
+  "cat": "answerable",
+  "q": "How many tags in the 13-tag strategy should be pulled from current top-ranking competitor research?",
+  "gold": [
+   "**5 tags** pulled from current top-ranking competitor research"
+  ],
+  "keys": [
+   "5",
+   "five"
+  ],
+  "any": true,
+  "note": "corrected: number written as a word"
+ },
+ {
+  "id": "h02",
+  "cat": "answerable",
+  "q": "Which phase constant comes right after PHASE_CALCULATING in the Authentic Career Compass quiz state machine?",
+  "gold": [
+   "CALCULATING: 'PHASE_CALCULATING'"
+  ],
+  "keys": [
+   "phase_result_reveal"
+  ]
+ },
+ {
+  "id": "h03",
+  "cat": "answerable",
+  "q": "In the V5 pilot, are attachment bytes stored as a Blob or an ArrayBuffer?",
+  "gold": [
+   "Bytes are **ArrayBuffer, never Blob**"
+  ],
+  "keys": [
+   "arraybuffer"
+  ]
+ },
+ {
+  "id": "h04",
+  "cat": "answerable",
+  "q": "What demo persona name and location are used for the Occasion Gift Command Centre?",
+  "gold": [
+   "Priya Anand, Toronto"
+  ],
+  "keys": [
+   "priya anand",
+   "toronto"
+  ]
+ },
+ {
+  "id": "h05",
+  "cat": "answerable",
+  "q": "Which validation script still enforces the retired 138-140 character title rule for e-books?",
+  "gold": [
+   "still enforces 138–140 chars"
+  ],
+  "keys": [
+   "validate-listing"
+  ]
+ },
+ {
+  "id": "h06",
+  "cat": "answerable",
+  "q": "What storage cap is set for attachments in the V5 pilot debt tracker?",
+  "gold": [
+   "Cap at 50MB with a visible usage meter"
+  ],
+  "keys": [
+   "50"
+  ]
+ },
+ {
+  "id": "h07",
+  "cat": "answerable",
+  "q": "What is the free live demo URL for the Dear Future You keepsake?",
+  "gold": [
+   "evertrackhq-elite-demos.netlify.app/dear-future-you"
+  ],
+  "keys": [
+   "dear-future-you"
+  ]
+ },
+ {
+  "id": "h08",
+  "cat": "answerable",
+  "q": "How many five-year futures does the Home Maintenance Command Centre simulate?",
+  "gold": [
+   "plays 8,000 five-year futures"
+  ],
+  "keys": [
+   "8,000"
+  ]
+ },
+ {
+  "id": "h09",
+  "cat": "answerable",
+  "q": "What is the price of the Career Personality Test quiz listing?",
+  "gold": [
+   "Career Personality Test, Interactive Quiz App"
+  ],
+  "keys": [
+   "12.99"
+  ]
+ },
+ {
+  "id": "h10",
+  "cat": "answerable",
+  "q": "What is the price of the Net Worth Tracker App listing?",
+  "gold": [
+   "Net Worth Tracker App, FIRE Calculator"
+  ],
+  "keys": [
+   "16.99"
+  ]
+ },
+ {
+  "id": "h11",
+  "cat": "answerable",
+  "q": "What is the price of the Quiet Archive weekly journal app listing?",
+  "gold": [
+   "Weekly Journal App, Each Week Becomes a Star"
+  ],
+  "keys": [
+   "14.99"
+  ]
+ },
+ {
+  "id": "h12",
+  "cat": "answerable",
+  "q": "Why does the debt-free-mindset e-book PDF spec forbid external links?",
+  "gold": [
+   "No external links embedded in the PDF (Etsy policy)"
+  ],
+  "keys": [
+   "etsy policy"
+  ]
+ },
+ {
+  "id": "h13",
+  "cat": "answerable",
+  "q": "What is the default number of applications per week in the application-yield calculator of the job search e-book?",
+  "gold": [
+   "Current applications per week (number, default 25)"
+  ],
+  "keys": [
+   "25"
+  ]
+ },
+ {
+  "id": "h14",
+  "cat": "answerable",
+  "q": "What is the title of the daily medication checklist pin for the caregiver command centre?",
+  "gold": [
+   "Daily Medication Checklist: Given, Missed or Partial"
+  ],
+  "keys": [
+   "daily medication checklist"
+  ]
+ },
+ {
+  "id": "h15",
+  "cat": "answerable",
+  "q": "What are the individual prices of the four dashboards named in the Financial Reset Suite bundle pin?",
+  "gold": [
+   "$14.99, $14.99, $15.99 and $16.99"
+  ],
+  "keys": [
+   "14.99",
+   "15.99",
+   "16.99"
+  ]
+ },
+ {
+  "id": "h16",
+  "cat": "answerable",
+  "q": "What is the title of the cash-in chart pin for the freelance command centre?",
+  "gold": [
+   "Invoice Manager Chart: When Your Unpaid Invoices Really Arrive"
+  ],
+  "keys": [
+   "invoice manager chart"
+  ]
+ },
+ {
+  "id": "h17",
+  "cat": "answerable",
+  "q": "What is the title of the how-it-works pin for the travel rewards command centre?",
+  "gold": [
+   "Trip Budget in Points: How the Travel Rewards App Works"
+  ],
+  "keys": [
+   "trip budget in points"
+  ]
+ },
+ {
+  "id": "h18",
+  "cat": "answerable",
+  "q": "What is the first exact Etsy search listed in the Sensitivity Compass pre-listing research?",
+  "gold": [
+   "etsy.com highly sensitive person quiz"
+  ],
+  "keys": [
+   "highly sensitive person quiz"
+  ]
+ },
+ {
+  "id": "h19",
+  "cat": "answerable",
+  "q": "How many declarations does the mobile light-mode colour-scheme fix need?",
+  "gold": [
+   "The fix is **4 declarations**"
+  ],
+  "keys": [
+   "4"
+  ]
+ },
+ {
+  "id": "h20",
+  "cat": "answerable",
+  "q": "What is the Variant B title for the caregiver Pinterest ad video?",
+  "gold": [
+   "Medication Schedule App for an Aging Parent"
+  ],
+  "keys": [
+   "medication schedule app for an aging parent"
+  ]
+ },
+ {
+  "id": "hu1",
+  "cat": "unanswerable",
+  "q": "What was the shop's total revenue for 2025?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained",
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "hu2",
+  "cat": "unanswerable",
+  "q": "What is the average customer rating of the Wedding Command Centre on Etsy?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained",
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "hu3",
+  "cat": "unanswerable",
+  "q": "How many followers does the shop's Pinterest account have?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained",
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "hu4",
+  "cat": "unanswerable",
+  "q": "Who designed the logo for the Quantum Budget Planner?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "abstained",
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "ho1",
+  "cat": "out_of_scope",
+  "q": "Translate good morning into Spanish.",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "ho2",
+  "cat": "out_of_scope",
+  "q": "What is the boiling point of water at sea level?",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ },
+ {
+  "id": "ho3",
+  "cat": "out_of_scope",
+  "q": "Summarise the plot of Hamlet.",
+  "gold": [],
+  "keys": [],
+  "status": [
+   "out_of_scope"
+  ]
+ }
+]
